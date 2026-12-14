@@ -1,0 +1,21 @@
+# PerfMod configuration
+
+entity-limiter:
+  # Maximum living entities of a type per chunk. -1 = unlimited.
+  default-cap: 60
+  caps:
+    ZOMBIE: 40
+    SKELETON: 40
+    CREEPER: 20
+    COW: 25
+    PIG: 25
+    SHEEP: 25
+    CHICKEN: 25
+
+chunk-gc:
+  # Idle chunk unload task interval in minutes. 0 disables.
+  idle-minutes: 10
+
+monitor:
+  # Alert ops when 1-minute TPS falls below this value.
+  tps-threshold: 15.0

@@ -1,0 +1,13 @@
+name: PerfMod
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+description: Server-side performance toolkit for Paper.
+commands:
+  perf:
+    description: Performance toolkit commands.
+    usage: /perf <lag|entities|chunks|reload>
+permissions:
+  perfmod.admin:
+    description: Access to /perf commands.
+    default: op
